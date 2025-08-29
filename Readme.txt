@@ -1,0 +1,2 @@
+- Install The required Software.
+- Run patcher to patch it and reboot.
